@@ -1,1 +1,1 @@
-Welcome to the manage-your-product wiki!
+Please find relevant class materials and descriptions from the index on the right.
