@@ -1,6 +1,6 @@
 # Syllabus
 
-Here's a general timeline for the class. It's subject to change based on individual product.
+Here's a general timeline for the class. It's subject to change based on individual product progress.
 
 - Week 1: Roadmap for your product
 - Week 2: User experiences and visual identity
