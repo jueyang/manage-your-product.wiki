@@ -21,3 +21,11 @@ I'd like to foster a culture in this studio where you and your team can work asy
 3. As we talk more about scope, we will associate each item in the scope with **next actions**, whether they are for yourself or your teammates. 
 
 These will all come with practice -- and you will get lots of them. (I will also help by calling you out if something isn't clear :)
+
+## "Office Hours"
+
+I am available virtually on Slack, in this repo, or my [call-me-maybe](https://github.com/jueyang/call-me-maybe) repo.
+
+You can make appointments with me on Slack. My available hours are 10am-1pm, Tuesday.
+
+Conrad will be available mostly remotely. 
