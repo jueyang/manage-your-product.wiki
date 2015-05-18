@@ -1,3 +1,7 @@
+## Class meets
+
+1pm-4:30pm, Tuesdays. Starting on June 9th. (First week is virtual meeting since I'm away.)
+
 ## Syllabus
 
 Here's a general timeline for the class. It's subject to change based on individual product progress.
