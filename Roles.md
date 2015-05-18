@@ -29,3 +29,7 @@ We are (mainly):
 ## Read this
 
 [The full-stack employee](https://medium.com/@chrismessina/the-full-stack-employee-ed0db089f0a1)
+
+## Conrad Wells, developer
+
+I'll do a proper intro to Conrad soon. He will be the lead developer for this class.
