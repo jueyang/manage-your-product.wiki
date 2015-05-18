@@ -18,7 +18,9 @@ You are on a spectrum of (mainly):
 - **UX designer**: know your audience/users; make your product actually meaningful to them.
 - **community manager**: outreach, market, organize.
 
-And your team members are (mainly): 
+## Roles of Conrad and me
+
+We are (mainly): 
 
 - **UI designer**: translate wireframe into concrete interactions on a screen/device.
 - **Visual designer**: create visual assets for the product, define the overall aesthetics.
