@@ -7,3 +7,7 @@ In this eleven-week studio you will develop and manage a product built to addres
 1. articulate your product to the developer team
 1. carry a discussion using technology vocabularies
 1. innovate within the constraints of an 11-week timeframe and limited resources
+
+## Conrad Wells, developer
+
+I'll do a proper intro to Conrad soon. He will be the lead developer for this class.
