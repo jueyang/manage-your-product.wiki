@@ -18,6 +18,10 @@ You are on a spectrum of (mainly):
 - **UX designer**: know your audience/users; make your product actually meaningful to them.
 - **community manager**: outreach, market, organize.
 
+For those of you who are looking to tap various datasets, whether existing or entrenched in pdfs, you will budget time to learn necessary skills to get the data together (and find the right people to help you.) So for you, add to the spectrum:
+
+- **content person with a focus on data**: gather, clean, produce datasets that can be used in the product
+
 ## Roles of Conrad and me
 
 We are (mainly): 
