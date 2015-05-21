@@ -11,14 +11,14 @@ Please download the [Slack Desktop App](https://itunes.apple.com/us/app/slack/id
 
 ## How to communicate better
 
-You have learned ways to engage your community, and we will further explore that as we discuss user experience and soliciting community feedback in the class.
+A good manager communicates effectively with their teammates, as well as at presentations toward people who are not familiar with the product. You have learned to listen and talk to your community (which we will explore further as we discuss user experience and soliciting community feedback in the class). That's good, but not enough.
 
-I'd like to foster a culture in this studio where you and your team can work asynchronously. To achieve that, here are a few principles:
+I'd like to foster a culture in this studio where you and your team can [work asynchronously](http://blog.vivekhaldar.com/post/26291176846/working-asynchronously). To achieve that, here are a few principles:
 
 1. Before you ask a question, google. Google is your best friend.
-1. When you do ask your question, present your findings and process (what you've got so far.)
+1. When you do ask your question, present your findings and process: what you have got so far & what you are looking to accomplish.
 2. Read [Meetings Are Toxic](http://gettingreal.37signals.com/ch07_Meetings_Are_Toxic.php).
-3. As we talk more about scope, we will associate each item in the scope with **next actions**, whether they are for yourself or your teammates. 
+3. As we talk more about scope, we will associate each item in the scope with **next actions**, which are items that are executable and trackable, whether they are for yourself or your teammates. 
 
 These will all come with practice -- and you will get lots of them. (I will also help by calling you out if something isn't clear :)
 
