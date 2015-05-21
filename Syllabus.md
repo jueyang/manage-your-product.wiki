@@ -1,6 +1,6 @@
 ## Class meets
 
-1pm-4:30pm, Tuesdays. Starting on June 9th. (First week is virtual meeting since I'm away.)
+1pm-4:30pm, Tuesdays. Starting on June 9th. (First week is virtual meeting, since I'll be on the other side of the globe.)
 
 ## Syllabus
 
@@ -20,6 +20,8 @@ Here's a general timeline for the class. It's subject to change based on individ
 
 ## Timeline
 
+![](http://i.imgur.com/cEtEriv.png)
+
 ### The first few weeks
 
 You will be introduced to common concepts in product development, such as user experience, interface and visual identity.
@@ -35,5 +37,3 @@ Your product prototype should be completed no later than week 9. Your final pres
 ## Last week
 
 We'll discuss the next steps you should take with your product in the final week.
-
-![](http://i.imgur.com/cEtEriv.png)
