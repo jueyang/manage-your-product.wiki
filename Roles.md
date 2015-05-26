@@ -36,4 +36,4 @@ We are (mainly):
 
 ## Conrad Wells, developer
 
-I'll do a proper intro to Conrad soon. He will be the lead developer for this class.
+Conrad is a web developer focused on Javascript and Ruby. Check out his work at http://conradwells.com
