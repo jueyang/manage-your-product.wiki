@@ -24,6 +24,9 @@ For those of you who are looking to tap various datasets, whether existing or en
 
 ## Roles of Conrad and me
 
+Conrad is a web developer focused on Javascript and Ruby. Check out his work at http://conradwells.com
+Jue is the technologist at CUNY-J. Her slightly older work is [here](http://goodlemons.com).
+
 We are (mainly): 
 
 - **UI designer**: translate wireframe into concrete interactions on a screen/device.
@@ -33,7 +36,3 @@ We are (mainly):
 ## Read this
 
 [The full-stack employee](https://medium.com/@chrismessina/the-full-stack-employee-ed0db089f0a1)
-
-## Conrad Wells, developer
-
-Conrad is a web developer focused on Javascript and Ruby. Check out his work at http://conradwells.com
