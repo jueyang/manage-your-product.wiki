@@ -25,6 +25,7 @@ For those of you who are looking to tap various datasets, whether existing or en
 ## Roles of Conrad and me
 
 Conrad is a web developer focused on Javascript and Ruby. Check out his work at http://conradwells.com
+
 Jue is the technologist at CUNY-J. Her slightly older work is [here](http://goodlemons.com).
 
 We are (mainly): 
