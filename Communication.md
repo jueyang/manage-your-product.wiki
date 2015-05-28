@@ -24,8 +24,9 @@ These will all come with practice -- and you will get lots of them. (I will also
 
 ## "Office Hours"
 
-I am available virtually on Slack, in this repo, or my [call-me-maybe](https://github.com/jueyang/call-me-maybe) repo.
+The quotes are not a joke. Given the nature of the class and the efficient ways to communicate, we are not stuck to a chair.
 
-You can make appointments with me on Slack. My available hours are 10am-1pm, Tuesday.
-
-Conrad will be available mostly remotely. 
+Who | Ways to get in touch | Meeting availability
+--- | --- | ---
+Jue | Slack, this repo, or the [call-me-maybe](https://github.com/jueyang/call-me-maybe) repo. Appointments can be make via Slack. | 10am-1pm, Tuesday; after class and remotely
+Conrad | Slack, this repo. When your projects start, in your own repo. | After class and remotely
