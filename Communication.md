@@ -24,7 +24,7 @@ These will all come with practice -- and you will get lots of them. (I will also
 
 ## "Office Hours"
 
-The quotes are not a joke. Given the nature of the class and the efficient ways to communicate, we are not stuck to a chair.
+The quotes are not a joke. Given the nature of the class, we are all efficient communicators and are not stuck to a chair.
 
 Who | Ways to get in touch | Meeting availability
 --- | --- | ---
