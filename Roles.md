@@ -22,13 +22,13 @@ For those of you who are looking to tap various datasets, whether existing or en
 
 - **content person with a focus on data**: gather, clean, produce datasets that can be used in the product
 
-## Roles of Conrad and me
+## Roles of Conrad and Jue
 
 Conrad is a web developer focused on Javascript and Ruby. Check out his work at http://conradwells.com
 
 Jue is the technologist at CUNY-J. Her slightly older work is [here](http://goodlemons.com).
 
-We are (mainly): 
+The two are (mainly): 
 
 - **UI designer**: translate wireframe into concrete interactions on a screen/device.
 - **Visual designer**: create visual assets for the product, define the overall aesthetics.
