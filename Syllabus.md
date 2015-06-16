@@ -1,6 +1,6 @@
 ## Class meets
 
-1pm-4:30pm, Tuesdays. Starting on June 9th. (First week is virtual meeting, since I'll be on the other side of the globe.)
+1pm-4:30pm, Tuesdays. Starting on June 9th. First week is virtual meeting.
 
 ## Syllabus
 
