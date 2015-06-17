@@ -10,5 +10,5 @@ Readings will be posted in Slack each week. Past readings are archived here.
 
 - [Why wireframe?](http://zurb.com/article/596/why-wireframe)
 - [The Secrets to Successful Design Sketches](http://zurb.com/article/227/the-secret-to-successful-design-sketches)
-- [Paper prototyping](http://alistapart.com/article/paperprototyping)
-- [Paper prototyping example (video)](https://www.youtube.com/watch?v=GrV2SZuRPv0) 
+- [Paper Prototyping](http://alistapart.com/article/paperprototyping)
+- [Paper Prototyping Example (video)](https://www.youtube.com/watch?v=GrV2SZuRPv0) 
