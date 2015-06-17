@@ -30,3 +30,5 @@ Who | Ways to get in touch | Meeting availability
 --- | --- | ---
 Jue | Slack, this repo, or the [call-me-maybe](https://github.com/jueyang/call-me-maybe) repo. Appointments can be make via Slack. | 10am-1pm, Tuesday; after class and remotely
 Conrad | Slack, this repo. When your projects start, in your own repo. | After class and remotely
+
+Based no class needs, additional meeting slots will posted on https://manage-your-product.etherpad.mozilla.org/1. Check Slack for announcements.
