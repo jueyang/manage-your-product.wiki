@@ -1,6 +1,6 @@
 ## Class meets
 
-1pm-4:30pm, Tuesdays. Starting on June 9th. First week is virtual meeting.
+1pm-4:30pm, Tuesdays in Rm 442. Starting on June 9th. First week is virtual meeting.
 
 ## Syllabus
 
