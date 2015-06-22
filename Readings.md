@@ -17,7 +17,7 @@ Readings will be posted in Slack each week. Past readings are archived here.
 
 ## Week 4: Learning code -- a discussion
 
-> As you work further on your product scope and flesh out your UI/UX through wireframes, you are fulfilling your roles as product manager and UX designer (novice or not :)) Now here's some food for thought: should designers (and for that matter, **managers** and **journalists**) learn code? For this week's reading, I present you two views.
+> As you work further on your product scope and flesh out your UI/UX through wireframes, you are fulfilling your [roles](https://github.com/jueyang/manage-your-product/wiki/Roles) as product manager and UX designer (novice or not :)) Now here's some food for thought: should designers (and for that matter, **managers** and **journalists**) learn code? For this week's reading, I present you two views.
 
 - [Why Designers Really Should Learn to Code](http://blog.capwatkins.com/why-designers-really-should-learn-to-code)
 - [We Don’t Need More Designers Who Can Code](https://medium.com/re-write/we-dont-need-more-designers-who-can-code-b81483d2a0e6)
