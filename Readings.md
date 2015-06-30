@@ -21,3 +21,7 @@ Readings will be posted in Slack each week. Past readings are archived here.
 
 - [Why Designers Really Should Learn to Code](http://blog.capwatkins.com/why-designers-really-should-learn-to-code)
 - [We Don’t Need More Designers Who Can Code](https://medium.com/re-write/we-dont-need-more-designers-who-can-code-b81483d2a0e6)
+
+## Week 5: A Product Manager’s Job
+
+- [A Product Manager’s Job](https://medium.com/@joshelman/a-product-managers-job-63c09a43d0ec)
