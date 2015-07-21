@@ -24,4 +24,15 @@ Readings will be posted in Slack each week. Past readings are archived here.
 
 ## Week 5: A Product Manager’s Job
 
+- [How do product managers generally write their specs? What are some good techniques?](http://www.quora.com/How-do-product-managers-generally-write-their-specs-What-are-some-good-techniques)
 - [A Product Manager’s Job](https://medium.com/@joshelman/a-product-managers-job-63c09a43d0ec)
+
+## Week 8: HTML/CSS prototype
+
+- [Make a website tutorial](https://www.codecademy.com/en/skills/make-a-website)
+- Other references on [hackdesign](https://hackdesign.org/lessons)
+
+## Week 9: MVP and communicating to developers
+
+- [Product development: Minimum viable product (MVP) approach](http://www.marsdd.com/mars-library/product-development-minimum-viable-product-mvp-approach/)
+- [How to effectively communicate with developers (as designers)](http://www.smashingmagazine.com/2009/08/14/how-to-effectively-communicate-with-developers/)
