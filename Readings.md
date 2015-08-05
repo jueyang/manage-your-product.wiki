@@ -37,7 +37,7 @@ Readings will be posted in Slack each week. Past readings are archived here.
 - [Product development: Minimum viable product (MVP) approach](http://www.marsdd.com/mars-library/product-development-minimum-viable-product-mvp-approach/)
 - [How to effectively communicate with developers (as designers)](http://www.smashingmagazine.com/2009/08/14/how-to-effectively-communicate-with-developers/)
 
-## Week 11: Product backlog/release/launch & user feedback
+## Week 11: Product backlog/release/launch & prototype feedback
 
 - [The product backlog: your ultimate to-do list](https://www.atlassian.com/agile/backlogs)
 - [Product release readiness: Product testing & product bugs](http://www.marsdd.com/mars-library/is-the-product-ready-for-release/)
